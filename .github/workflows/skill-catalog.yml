@@ -2,10 +2,11 @@ name: Skill catalog
 
 on:
   pull_request:
+    branches: [main]
     paths: ['skill-catalog/**', '.github/workflows/skill-catalog.yml']
   push:
+    branches: [main]
     paths: ['skill-catalog/**', '.github/workflows/skill-catalog.yml']
-    tags: ['skills-v*']
 
 permissions:
   contents: read
@@ -25,19 +26,29 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: python skill-catalog/check_versions.py "$BASE_SHA"
-      - run: python skill-catalog/build.py --repository "$GITHUB_REPOSITORY" --tag "${GITHUB_REF_NAME}" --output "$RUNNER_TEMP/skill-catalog"
+      - run: python skill-catalog/build.py --repository "$GITHUB_REPOSITORY" --tag "skills-${GITHUB_SHA}" --output "$RUNNER_TEMP/skill-catalog"
   publish:
-    if: startsWith(github.ref, 'refs/tags/skills-v')
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python skill-catalog/build.py --repository "$GITHUB_REPOSITORY" --tag "$GITHUB_REF_NAME" --output "$RUNNER_TEMP/skill-catalog"
+      - name: Confirm commit is a merged pull request
+        id: merged
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls" --jq "[.[] | select(.base.ref == \"main\" and .merged_at != null and .merge_commit_sha == \"$GITHUB_SHA\")] | length")
+          if [ "$count" -gt 0 ]; then echo 'publish=true' >> "$GITHUB_OUTPUT"; fi
+      - if: steps.merged.outputs.publish == 'true'
+        run: python skill-catalog/build.py --repository "$GITHUB_REPOSITORY" --tag "skills-${GITHUB_SHA}" --output "$RUNNER_TEMP/skill-catalog"
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP"/skill-catalog/* --title "Skill catalog $GITHUB_REF_NAME" --notes "Kiword Skill catalog release."
+        if: steps.merged.outputs.publish == 'true'
+        run: gh release create "skills-${GITHUB_SHA}" "$RUNNER_TEMP"/skill-catalog/* --target "$GITHUB_SHA" --title "Skill catalog ${GITHUB_SHA:0:7}" --notes "Kiword Skill catalog release."
