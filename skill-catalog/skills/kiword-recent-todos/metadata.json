@@ -1,0 +1,17 @@
+{
+  "id": "kiword-recent-todos",
+  "version": "1.0.0",
+  "name": "Collect recent action items",
+  "description": "Collect action items and commitments from recent Kiword Listen meetings.",
+  "category": "meeting",
+  "group": "across",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "mcp": [
+    "list_meetings",
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}

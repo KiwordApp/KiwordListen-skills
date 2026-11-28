@@ -1,0 +1,15 @@
+{
+  "id": "kiword-make-me-sound-smart",
+  "version": "1.0.0",
+  "name": "Help me contribute",
+  "description": "Draft a useful spoken contribution to the current Kiword Listen discussion.",
+  "category": "meeting",
+  "group": "during",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "mcp": [
+    "get_live_transcript"
+  ]
+}
