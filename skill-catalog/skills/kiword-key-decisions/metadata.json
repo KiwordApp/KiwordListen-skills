@@ -1,0 +1,17 @@
+{
+  "id": "kiword-key-decisions",
+  "version": "1.0.0",
+  "name": "Trace key decisions",
+  "description": "Trace confirmed decisions and changes of direction across Kiword Listen meetings.",
+  "category": "meeting",
+  "group": "across",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "mcp": [
+    "list_meetings",
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}

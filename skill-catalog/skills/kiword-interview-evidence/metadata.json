@@ -1,0 +1,16 @@
+{
+  "id": "kiword-interview-evidence",
+  "version": "1.0.0",
+  "name": "Interview evidence",
+  "description": "Organize interview evidence by job-related competency.",
+  "category": "interview",
+  "group": "after",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "mcp": [
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}

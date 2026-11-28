@@ -1,0 +1,16 @@
+{
+  "id": "kiword-interview-feedback",
+  "version": "1.0.0",
+  "name": "Interview feedback draft",
+  "description": "Draft evidence-based interview feedback for human review.",
+  "category": "interview",
+  "group": "after",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "mcp": [
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}

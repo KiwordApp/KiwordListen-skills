@@ -1,0 +1,16 @@
+{
+  "id": "kiword-interview-rounds",
+  "version": "1.0.0",
+  "name": "Interview rounds synthesis",
+  "description": "Synthesize evidence across explicitly identified interview rounds.",
+  "category": "interview",
+  "group": "across",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "mcp": [
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}
