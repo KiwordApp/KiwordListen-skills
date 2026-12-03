@@ -1,0 +1,19 @@
+{
+  "packId": "water-cycle-example-v1",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Water cycle chapter",
+      "location": "Section 1: Evaporation and condensation",
+      "path": "source.md",
+      "excerpt": "Solar energy causes liquid water to evaporate into water vapor."
+    },
+    {
+      "id": "s2",
+      "title": "Water cycle chapter",
+      "location": "Section 2: Precipitation and collection",
+      "path": "source.md",
+      "excerpt": "Water falls from clouds as precipitation, including rain or snow."
+    }
+  ]
+}
