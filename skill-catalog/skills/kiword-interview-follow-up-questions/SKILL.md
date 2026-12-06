@@ -1,5 +1,5 @@
 ---
-name: kiword-interview-followups
+name: kiword-interview-follow-up-questions
 description: Suggest grounded follow-up questions during an interview.
 ---
 

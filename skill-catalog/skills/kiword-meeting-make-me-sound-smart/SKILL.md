@@ -1,5 +1,5 @@
 ---
-name: kiword-make-me-sound-smart
+name: kiword-meeting-make-me-sound-smart
 description: Draft a useful spoken contribution to the current Kiword Listen discussion.
 ---
 

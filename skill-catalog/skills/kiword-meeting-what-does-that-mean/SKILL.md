@@ -1,5 +1,5 @@
 ---
-name: kiword-what-does-that-mean
+name: kiword-meeting-what-does-that-mean
 description: Explain an unfamiliar term or statement in the current Kiword Listen meeting.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: kiword-suggest-questions
+name: kiword-meeting-suggest-questions
 description: Suggest follow-up questions grounded in the current Kiword Listen discussion.
 ---
 
