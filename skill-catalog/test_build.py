@@ -21,6 +21,24 @@ class CatalogTest(unittest.TestCase):
                 self.assertIn(f"{entry['id']}/SKILL.md", package.namelist())
                 self.assertNotIn(f"{entry['id']}/metadata.json", package.namelist())
 
+    def test_reject_unprefixed_skill_name(self):
+        with tempfile.TemporaryDirectory() as temp:
+            source = Path(temp) / "skills"
+            source.mkdir()
+            (source / "meeting-recap").mkdir()
+            with self.assertRaisesRegex(ValueError, "invalid skill directory"):
+                build(source, Path(temp) / "out", "KiwordApp/KiwordListen-skills", "skills-test")
+
+    def test_reject_category_mismatch(self):
+        with tempfile.TemporaryDirectory() as temp:
+            source = Path(temp) / "skills"
+            skill = source / "kiword-learning-example"
+            skill.mkdir(parents=True)
+            metadata = {"id": skill.name, "version": "1.0.0", "name": "Example", "description": "Example", "category": "meeting", "group": "after"}
+            (skill / "metadata.json").write_text(json.dumps(metadata))
+            with self.assertRaisesRegex(ValueError, "kiword-<category>"):
+                build(source, Path(temp) / "out", "KiwordApp/KiwordListen-skills", "skills-test")
+
     def test_reject_invalid_repository(self):
         with tempfile.TemporaryDirectory() as temp:
             with self.assertRaises(ValueError):
