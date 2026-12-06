@@ -1,5 +1,5 @@
 ---
-name: study-pack
+name: kiword-learning-study-pack
 description: Turn supplied learning materials into sourced offline notes, interactive flashcards, or a practice exam; generate all three only when a complete study pack is requested.
 ---
 
