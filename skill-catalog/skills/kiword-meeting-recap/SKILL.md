@@ -1,5 +1,5 @@
 ---
-name: meeting-recap
+name: kiword-meeting-recap
 description: Summarize a Kiword Listen meeting, its decisions, and action items using its MCP tools.
 ---
 

@@ -1,8 +1,8 @@
 {
-  "id": "kiword-recent-todos",
+  "id": "kiword-meeting-key-decisions",
   "version": "1.0.0",
-  "name": "Collect recent action items",
-  "description": "Collect action items and commitments from recent Kiword Listen meetings.",
+  "name": "Trace key decisions",
+  "description": "Trace confirmed decisions and changes of direction across Kiword Listen meetings.",
   "category": "meeting",
   "group": "across",
   "agents": [

@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
-ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+ID = re.compile(r"^kiword-[a-z0-9]+(?:-[a-z0-9]+)*$")
 VERSION = re.compile(r"^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$")
 CATEGORIES = ["meeting", "learning", "interview", "other"]
 GROUPS = ["before", "during", "after", "across"]
@@ -35,6 +35,8 @@ def build(source: Path, output: Path, repository: str, tag: str) -> None:
             raise ValueError(f"missing description or name: {directory}")
         if metadata.get("category") not in CATEGORIES or metadata.get("group") not in GROUPS:
             raise ValueError(f"invalid category or group: {directory}")
+        if not identifier.startswith(f"kiword-{metadata['category']}-"):
+            raise ValueError(f"skill id must start with kiword-<category>-: {directory}")
         if not isinstance(metadata.get("agents"), list) or not metadata["agents"] or any(a not in ("codex", "claude") for a in metadata["agents"]):
             raise ValueError(f"invalid agents: {directory}")
         if not isinstance(metadata.get("mcp"), list) or any(not isinstance(x, str) or not x for x in metadata["mcp"]):

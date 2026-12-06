@@ -1,12 +1,12 @@
 ---
-name: kiword-key-decisions
-description: Trace confirmed decisions and changes of direction across Kiword Listen meetings.
+name: kiword-meeting-suggest-topics
+description: Prepare an agenda for an upcoming meeting using unresolved issues from earlier Kiword Listen recordings.
 ---
 
-# Trace key decisions
+# Prepare meeting topics
 
 If the user supplied a recording ID, start with `get_meeting_overview` for that ID. If missing, ask them to check it in Listen. Ask before expanding beyond supplied recordings. For an explicitly requested multi-meeting review, use `list_meetings` within the agreed scope; if the scope is unclear, establish it first. Read each relevant overview, then use `get_transcript_segment` for supporting passages. Cite meeting IDs and timestamps when available.
 
-Separate approved choices from proposals. For each confirmed decision give the choice, meeting ID, and stated rationale if available. When a later meeting supersedes an earlier choice, show both in date order. Flag contradictions without inventing consensus.
+Select up to three topics that warrant discussion now. For each give the prior meeting and the unresolved issue, then suggest one question or decision for the agenda. Drop topics that later evidence shows were settled.
 
 Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.

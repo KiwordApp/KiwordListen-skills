@@ -1,5 +1,5 @@
 {
-  "id": "kiword-suggest-topics",
+  "id": "kiword-meeting-suggest-topics",
   "version": "1.0.0",
   "name": "Prepare meeting topics",
   "description": "Prepare an agenda for an upcoming meeting using unresolved issues from earlier Kiword Listen recordings.",

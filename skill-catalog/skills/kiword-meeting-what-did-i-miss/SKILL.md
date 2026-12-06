@@ -1,5 +1,5 @@
 ---
-name: kiword-what-did-i-miss
+name: kiword-meeting-what-did-i-miss
 description: Catch someone up on the part of an active Kiword Listen meeting they missed.
 ---
 

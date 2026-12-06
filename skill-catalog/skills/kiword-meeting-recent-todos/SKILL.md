@@ -1,5 +1,5 @@
 ---
-name: kiword-recent-todos
+name: kiword-meeting-recent-todos
 description: Collect action items and commitments from recent Kiword Listen meetings.
 ---
 
