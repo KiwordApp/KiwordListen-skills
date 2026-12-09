@@ -9,4 +9,4 @@ Call `get_live_transcript` for the relevant recent window. Check `meetingInProgr
 
 Find the latest unresolved assumption, trade-off or ownership gap. Offer up to three short questions the user can ask verbatim. Connect each to what was said and omit questions already answered.
 
-Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.
+Do not present assumptions as facts; cite the transcript timestamp when available. Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.

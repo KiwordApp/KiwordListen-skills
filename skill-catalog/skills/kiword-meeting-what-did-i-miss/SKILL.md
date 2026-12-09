@@ -9,4 +9,4 @@ Call `get_live_transcript` for the relevant recent window. Check `meetingInProgr
 
 Use the requested absence window, or a short recent window if unspecified. State the window covered. Summarize what changed, what was decided and what is being discussed now. If the transcript starts late, say where coverage begins.
 
-Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.
+Distinguish confirmed decisions from proposals, and cite transcript timestamps when available. Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.

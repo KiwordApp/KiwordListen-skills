@@ -1,6 +1,6 @@
 {
   "id": "kiword-meeting-suggest-questions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Suggest questions",
   "description": "Suggest follow-up questions grounded in the current Kiword Listen discussion.",
   "category": "meeting",

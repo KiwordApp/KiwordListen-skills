@@ -9,4 +9,4 @@ Call `get_live_transcript` for the relevant recent window. Check `meetingInProgr
 
 Identify the immediate decision or disagreement. Draft one natural sentence that connects two points already raised, followed by a concrete next question. Phrase an inference as a suggestion. Do not claim the user did work or holds expertise they never mentioned.
 
-Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.
+Cite the transcript timestamp supporting the contribution when available. Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.
