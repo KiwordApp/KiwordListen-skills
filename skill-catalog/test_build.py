@@ -9,6 +9,17 @@ from build import ROOT, build
 
 
 class CatalogTest(unittest.TestCase):
+    def test_suggest_questions_is_discoverable_in_claude_code(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp)
+            build(ROOT / "skills", output, "KiwordApp/KiwordListen-skills", "skills-test")
+            catalog = json.loads((output / "catalog.json").read_text())
+            skill = next(s for s in catalog["skills"] if s["id"] == "kiword-meeting-suggest-questions")
+            self.assertIn("claude-code", skill["agents"])
+            for entry in catalog["skills"]:
+                self.assertTrue(entry["id"].startswith("kiword-"))
+                self.assertEqual(entry["name"], "/" + entry["id"])
+
     def test_release_assets_and_checksum(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp)

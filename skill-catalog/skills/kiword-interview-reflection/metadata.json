@@ -1,13 +1,14 @@
 {
   "id": "kiword-interview-reflection",
-  "version": "1.0.0",
-  "name": "Interview reflection",
+  "version": "1.0.1",
+  "name": "/kiword-interview-reflection",
   "description": "Review an interview from the candidate perspective and identify practical improvements.",
   "category": "interview",
   "group": "after",
   "agents": [
     "codex",
-    "claude"
+    "claude",
+    "claude-code"
   ],
   "mcp": [
     "get_meeting_overview",

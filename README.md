@@ -6,3 +6,24 @@ MCP tools to help AI agents work with meeting and lecture recordings.
 See [the catalog guide](skill-catalog/README.md) for the folder format,
 validation, versioning, and release process. Skill catalog releases are
 published independently from the Kiword Listen application.
+
+## Contributing
+
+Contributions that improve existing skills or add useful workflows are welcome. Please open a pull request against `main` and follow these requirements:
+
+1. Put each skill in its own directory under `skill-catalog/skills/`. Include `metadata.json`, `SKILL.md`, and any supporting files. The directory name, metadata `id`, and `SKILL.md` frontmatter `name` must match and use lowercase letters, numbers, and hyphens.
+2. Provide a description in both metadata and `SKILL.md` frontmatter. Set a valid semantic version, category, group, supported agents, and MCP tool list in the metadata. Use an existing skill as a reference.
+3. Increment the skill's version whenever its contents change. Write skills, scripts, and code comments in English.
+4. Validate and package the catalog locally before submitting:
+
+   ```bash
+   python skill-catalog/build.py --repository KiwordApp/KiwordListen-skills --tag skills-test --output <directory>
+   ```
+
+5. Describe the workflow and the changes in your pull request. Keep instructions grounded in the available MCP tools and avoid inventing facts from recordings.
+
+Pull requests targeting `main` are validated without publishing. Changes to the catalog or workflow merged into `main` trigger validation and a GitHub Release; direct pushes and tag pushes do not publish releases. See the [catalog guide](skill-catalog/README.md) for details.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

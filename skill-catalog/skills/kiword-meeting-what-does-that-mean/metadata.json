@@ -1,13 +1,14 @@
 {
   "id": "kiword-meeting-what-does-that-mean",
-  "version": "1.0.1",
-  "name": "Explain a term",
+  "version": "1.0.2",
+  "name": "/kiword-meeting-what-does-that-mean",
   "description": "Explain an unfamiliar term or statement in the current Kiword Listen meeting.",
   "category": "meeting",
   "group": "during",
   "agents": [
     "codex",
-    "claude"
+    "claude",
+    "claude-code"
   ],
   "mcp": [
     "get_live_transcript"

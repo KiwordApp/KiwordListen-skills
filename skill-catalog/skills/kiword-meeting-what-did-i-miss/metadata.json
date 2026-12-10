@@ -1,13 +1,14 @@
 {
   "id": "kiword-meeting-what-did-i-miss",
-  "version": "1.0.1",
-  "name": "Catch me up",
+  "version": "1.0.2",
+  "name": "/kiword-meeting-what-did-i-miss",
   "description": "Catch someone up on the part of an active Kiword Listen meeting they missed.",
   "category": "meeting",
   "group": "during",
   "agents": [
     "codex",
-    "claude"
+    "claude",
+    "claude-code"
   ],
   "mcp": [
     "get_live_transcript"
