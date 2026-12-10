@@ -1,13 +1,14 @@
 {
   "id": "kiword-interview-feedback",
-  "version": "1.0.0",
-  "name": "Interview feedback draft",
+  "version": "1.0.1",
+  "name": "/kiword-interview-feedback",
   "description": "Draft evidence-based interview feedback for human review.",
   "category": "interview",
   "group": "after",
   "agents": [
     "codex",
-    "claude"
+    "claude",
+    "claude-code"
   ],
   "mcp": [
     "get_meeting_overview",

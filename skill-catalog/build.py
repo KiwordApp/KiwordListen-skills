@@ -37,7 +37,7 @@ def build(source: Path, output: Path, repository: str, tag: str) -> None:
             raise ValueError(f"invalid category or group: {directory}")
         if not identifier.startswith(f"kiword-{metadata['category']}-"):
             raise ValueError(f"skill id must start with kiword-<category>-: {directory}")
-        if not isinstance(metadata.get("agents"), list) or not metadata["agents"] or any(a not in ("codex", "claude") for a in metadata["agents"]):
+        if not isinstance(metadata.get("agents"), list) or not metadata["agents"] or any(a not in ("codex", "claude", "claude-code") for a in metadata["agents"]):
             raise ValueError(f"invalid agents: {directory}")
         if not isinstance(metadata.get("mcp"), list) or any(not isinstance(x, str) or not x for x in metadata["mcp"]):
             raise ValueError(f"invalid mcp list: {directory}")

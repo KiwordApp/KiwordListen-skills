@@ -1,13 +1,14 @@
 {
   "id": "kiword-meeting-suggest-questions",
-  "version": "1.0.1",
-  "name": "Suggest questions",
+  "version": "1.0.2",
+  "name": "/kiword-meeting-suggest-questions",
   "description": "Suggest follow-up questions grounded in the current Kiword Listen discussion.",
   "category": "meeting",
   "group": "during",
   "agents": [
     "codex",
-    "claude"
+    "claude",
+    "claude-code"
   ],
   "mcp": [
     "get_live_transcript"
