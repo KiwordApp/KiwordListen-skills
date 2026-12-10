@@ -9,4 +9,4 @@ Call `get_live_transcript` for the relevant recent window. Check `meetingInProgr
 
 Locate the phrase in the surrounding exchange. Explain its likely meaning in one or two sentences and tie it to the issue being discussed. If several phrases or expansions fit, quote short candidates and ask which the user meant.
 
-Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.
+Distinguish interpretation from what was said, and cite the transcript timestamp when available. Answer in the user's language. If the required Listen tools are unavailable, explain what access is missing.

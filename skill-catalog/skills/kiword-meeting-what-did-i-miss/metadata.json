@@ -1,6 +1,6 @@
 {
   "id": "kiword-meeting-what-did-i-miss",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Catch me up",
   "description": "Catch someone up on the part of an active Kiword Listen meeting they missed.",
   "category": "meeting",
