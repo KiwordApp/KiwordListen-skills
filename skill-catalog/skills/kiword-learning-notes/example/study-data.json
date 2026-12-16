@@ -1,0 +1,68 @@
+{
+  "packId": "compound-interest-example-v1",
+  "title": "Compound interest",
+  "language": "en",
+  "subtitle": "Sourced notes built from a single chapter",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Compound interest chapter",
+      "location": "Section 1: Growth formula",
+      "path": "source.md",
+      "excerpt": "Compound interest grows a principal P at a rate r per period over n periods. The balance is A = P(1 + r)^n."
+    },
+    {
+      "id": "s2",
+      "title": "Compound interest chapter",
+      "location": "Section 2: Comparing simple and compound growth",
+      "path": "source.md",
+      "excerpt": "Compound interest grows geometrically and overtakes simple interest after the first period."
+    }
+  ],
+  "sections": [
+    {
+      "id": "growth",
+      "title": "Growth formula",
+      "summary": "Compound interest multiplies the principal by (1 + r) every period, so the balance also earns interest on interest.",
+      "explanation": "The balance after n periods is the principal multiplied by (1 + r) n times. Each period also grows the interest already earned, so the effective growth is $1 + r$ per period rather than a fixed amount.",
+      "highlights": [
+        "The balance grows by the factor (1 + r) every period.",
+        "Interest is earned on previously earned interest.",
+        "A longer horizon or a higher rate makes the effect larger."
+      ],
+      "formulas": [
+        { "tex": "A = P\\,(1 + r)^{n}", "caption": "Balance A after n periods" }
+      ],
+      "table": {
+        "caption": "Balance of 1000 at r = 5%",
+        "columns": ["Periods", "Simple", "Compound"],
+        "rows": [
+          ["1", "1050.00", "1050.00"],
+          ["2", "1100.00", "1102.50"],
+          ["3", "1150.00", "1157.63"],
+          ["4", "1200.00", "1215.51"]
+        ]
+      },
+      "source": "s1"
+    },
+    {
+      "id": "compare",
+      "title": "Simple vs compound growth",
+      "summary": "Simple interest grows linearly, while compound interest grows geometrically and overtakes it after the first period.",
+      "explanation": "Simple interest adds the same amount each period. Compound interest adds a percentage of a growing balance, so it overtakes simple interest after the first period.",
+      "highlights": [
+        "Simple interest is linear.",
+        "Compound interest is geometric."
+      ],
+      "example": "For P = 1000 and r = 5%, compound interest reaches about 1215.51 after four periods, compared with 1200 using simple interest.",
+      "figures": [
+        {
+          "src": "figures/compound-growth.svg",
+          "alt": "Line chart comparing simple and compound growth over four periods",
+          "caption": "Compound interest (teal) stays above simple interest (orange) after the first period."
+        }
+      ],
+      "source": "s2"
+    }
+  ]
+}

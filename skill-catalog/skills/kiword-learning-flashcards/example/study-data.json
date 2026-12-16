@@ -1,0 +1,59 @@
+{
+  "packId": "compound-interest-example-v1",
+  "title": "Compound interest",
+  "language": "en",
+  "subtitle": "Flashcard deck built from a single chapter",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Compound interest chapter",
+      "location": "Section 1: Growth formula",
+      "path": "source.md",
+      "excerpt": "Compound interest grows a principal P at a rate r per period over n periods. The balance is A = P(1 + r)^n."
+    },
+    {
+      "id": "s2",
+      "title": "Compound interest chapter",
+      "location": "Section 2: Comparing simple and compound growth",
+      "path": "source.md",
+      "excerpt": "Compound interest grows geometrically and overtakes simple interest after the first period."
+    }
+  ],
+  "sections": [
+    {
+      "id": "growth",
+      "title": "Growth formula",
+      "summary": "The balance grows by the factor (1 + r) every period.",
+      "source": "s1"
+    },
+    {
+      "id": "compare",
+      "title": "Simple vs compound growth",
+      "summary": "Compound interest overtakes simple interest after the first period.",
+      "source": "s2"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "question": "What factor multiplies the balance each period under compound interest?",
+      "answer": "The factor is $(1 + r)$.",
+      "source": "s1",
+      "section": "growth"
+    },
+    {
+      "id": "c2",
+      "question": "Which growth is geometric?",
+      "answer": "Compound interest.",
+      "source": "s2",
+      "section": "compare"
+    },
+    {
+      "id": "c3",
+      "question": "How much does 1000 reach after four periods at r = 5% with compound interest?",
+      "answer": "About 1215.51, from $A = 1000(1.05)^{4}$.",
+      "source": "s2",
+      "section": "compare"
+    }
+  ]
+}

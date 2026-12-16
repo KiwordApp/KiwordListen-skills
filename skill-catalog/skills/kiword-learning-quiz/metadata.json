@@ -1,0 +1,10 @@
+{
+  "id": "kiword-learning-quiz",
+  "version": "1.0.0",
+  "name": "/kiword-learning-quiz",
+  "description": "Turn learning materials into a sourced offline practice quiz with graded answers and review links.",
+  "category": "learning",
+  "group": "after",
+  "agents": ["codex", "claude", "claude-code"],
+  "mcp": []
+}

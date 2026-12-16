@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-label="Simple versus compound growth">
+  <rect width="480" height="240" fill="#ffffff"/>
+  <line x1="48" y1="200" x2="440" y2="200" stroke="#d7e0d8" stroke-width="1"/>
+  <line x1="48" y1="24" x2="48" y2="200" stroke="#d7e0d8" stroke-width="1"/>
+  <polyline points="48,168 146,148 244,128 342,108 440,88" fill="none" stroke="#bf7835" stroke-width="3"/>
+  <polyline points="48,168 146,136 244,104 342,72 440,40" fill="none" stroke="#1b625a" stroke-width="3"/>
+  <text x="60" y="36" font-family="sans-serif" font-size="13" fill="#1b625a">Compound</text>
+  <text x="60" y="54" font-family="sans-serif" font-size="13" fill="#bf7835">Simple</text>
+  <text x="200" y="228" font-family="sans-serif" font-size="12" fill="#53706a">Periods 1 - 4</text>
+</svg>
