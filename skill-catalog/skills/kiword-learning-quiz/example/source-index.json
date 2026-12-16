@@ -1,0 +1,19 @@
+{
+  "packId": "compound-interest-example-v1",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Compound interest chapter",
+      "location": "Section 1: Growth formula",
+      "path": "source.md",
+      "excerpt": "Compound interest grows a principal P at a rate r per period over n periods. The balance is A = P(1 + r)^n."
+    },
+    {
+      "id": "s2",
+      "title": "Compound interest chapter",
+      "location": "Section 2: Comparing simple and compound growth",
+      "path": "source.md",
+      "excerpt": "Compound interest grows geometrically and overtakes simple interest after the first period."
+    }
+  ]
+}

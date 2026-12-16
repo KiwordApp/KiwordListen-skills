@@ -1,0 +1,69 @@
+{
+  "packId": "compound-interest-example-v1",
+  "title": "Compound interest",
+  "language": "en",
+  "subtitle": "Practice quiz built from a single chapter",
+  "durationMinutes": 5,
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Compound interest chapter",
+      "location": "Section 1: Growth formula",
+      "path": "source.md",
+      "excerpt": "Compound interest grows a principal P at a rate r per period over n periods. The balance is A = P(1 + r)^n."
+    },
+    {
+      "id": "s2",
+      "title": "Compound interest chapter",
+      "location": "Section 2: Comparing simple and compound growth",
+      "path": "source.md",
+      "excerpt": "Compound interest grows geometrically and overtakes simple interest after the first period."
+    }
+  ],
+  "sections": [
+    {
+      "id": "growth",
+      "title": "Growth formula",
+      "summary": "The balance grows by the factor (1 + r) every period.",
+      "source": "s1"
+    },
+    {
+      "id": "compare",
+      "title": "Simple vs compound growth",
+      "summary": "Compound interest overtakes simple interest after the first period.",
+      "source": "s2"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "question": "Which growth is geometric?",
+      "options": ["Simple interest", "Compound interest", "Neither"],
+      "answer": 1,
+      "explanation": "Compound interest multiplies the balance by $(1 + r)$ each period.",
+      "source": "s1",
+      "section": "growth"
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "question": "For P = 1000 and r = 5%, which value is reached after four periods with compound interest?",
+      "options": ["1200.00", "1215.51", "1102.50"],
+      "answer": 1,
+      "explanation": "The chapter states compound interest reaches about 1215.51 after four periods.",
+      "source": "s2",
+      "section": "compare"
+    },
+    {
+      "id": "q3",
+      "type": "short",
+      "question": "Explain why compound interest overtakes simple interest.",
+      "answer": "Compound interest adds a percentage of a growing balance, so it earns interest on interest and grows geometrically, while simple interest adds a fixed amount each period.",
+      "points": ["States that interest is earned on interest", "Contrasts geometric with linear growth"],
+      "explanation": "Simple interest is linear; compound interest is geometric and exceeds it after the first period.",
+      "source": "s2",
+      "section": "compare"
+    }
+  ]
+}

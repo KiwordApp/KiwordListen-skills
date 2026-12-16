@@ -1,0 +1,10 @@
+{
+  "id": "kiword-learning-mindmap",
+  "version": "1.0.0",
+  "name": "/kiword-learning-mindmap",
+  "description": "Turn learning materials into a sourced, collapsible offline mind map with Markdown and OPML export.",
+  "category": "learning",
+  "group": "after",
+  "agents": ["codex", "claude", "claude-code"],
+  "mcp": []
+}
