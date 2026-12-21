@@ -1,6 +1,6 @@
 {
   "id": "kiword-meeting-make-me-sound-smart",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "name": "/kiword-meeting-make-me-sound-smart",
   "description": "Draft a useful spoken contribution to the current Kiword Listen discussion.",
   "category": "meeting",
@@ -8,7 +8,8 @@
   "agents": [
     "codex",
     "claude",
-    "claude-code"
+    "claude-code",
+    "workbuddy"
   ],
   "mcp": [
     "get_live_transcript"

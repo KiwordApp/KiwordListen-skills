@@ -1,6 +1,6 @@
 {
   "id": "kiword-meeting-key-decisions",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "/kiword-meeting-key-decisions",
   "description": "Trace confirmed decisions and changes of direction across Kiword Listen meetings.",
   "category": "meeting",
@@ -8,7 +8,8 @@
   "agents": [
     "codex",
     "claude",
-    "claude-code"
+    "claude-code",
+    "workbuddy"
   ],
   "mcp": [
     "list_meetings",

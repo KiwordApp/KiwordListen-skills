@@ -1,6 +1,6 @@
 {
   "id": "kiword-interview-follow-up-questions",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "/kiword-interview-follow-up-questions",
   "description": "Suggest grounded follow-up questions during an interview.",
   "category": "interview",
@@ -8,7 +8,8 @@
   "agents": [
     "codex",
     "claude",
-    "claude-code"
+    "claude-code",
+    "workbuddy"
   ],
   "mcp": [
     "get_live_transcript"

@@ -1,6 +1,6 @@
 {
   "id": "kiword-interview-follow-up",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "/kiword-interview-follow-up",
   "description": "Draft a candidate interview thank-you or status follow-up message.",
   "category": "interview",
@@ -8,7 +8,8 @@
   "agents": [
     "codex",
     "claude",
-    "claude-code"
+    "claude-code",
+    "workbuddy"
   ],
   "mcp": [
     "get_meeting_overview",

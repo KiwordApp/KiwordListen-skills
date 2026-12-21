@@ -1,10 +1,10 @@
 {
   "id": "kiword-learning-flashcards",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "/kiword-learning-flashcards",
   "description": "Turn learning materials into sourced offline flashcards with review tracking and Anki export.",
   "category": "learning",
   "group": "after",
-  "agents": ["codex", "claude", "claude-code"],
+  "agents": ["codex", "claude", "claude-code", "workbuddy"],
   "mcp": []
 }

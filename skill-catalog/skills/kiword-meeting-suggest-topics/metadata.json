@@ -1,6 +1,6 @@
 {
   "id": "kiword-meeting-suggest-topics",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "name": "/kiword-meeting-suggest-topics",
   "description": "Prepare an agenda for an upcoming meeting using unresolved issues from earlier Kiword Listen recordings.",
   "category": "meeting",
@@ -8,7 +8,8 @@
   "agents": [
     "codex",
     "claude",
-    "claude-code"
+    "claude-code",
+    "workbuddy"
   ],
   "mcp": [
     "list_meetings",
