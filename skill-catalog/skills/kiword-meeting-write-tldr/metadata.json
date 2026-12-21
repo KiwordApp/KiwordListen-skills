@@ -1,0 +1,18 @@
+{
+  "id": "kiword-meeting-write-tldr",
+  "version": "1.0.0",
+  "name": "/kiword-meeting-write-tldr",
+  "description": "Write a three-sentence tldr of a Kiword Listen meeting to paste into a team chat.",
+  "category": "meeting",
+  "group": "after",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}

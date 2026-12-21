@@ -1,6 +1,6 @@
 {
   "id": "kiword-interview-prep",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "/kiword-interview-prep",
   "description": "Prepare an interviewer with role-relevant questions and evidence to seek.",
   "category": "interview",
@@ -8,7 +8,8 @@
   "agents": [
     "codex",
     "claude",
-    "claude-code"
+    "claude-code",
+    "workbuddy"
   ],
   "mcp": [
     "get_meeting_overview",

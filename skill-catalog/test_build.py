@@ -20,6 +20,14 @@ class CatalogTest(unittest.TestCase):
                 self.assertTrue(entry["id"].startswith("kiword-"))
                 self.assertEqual(entry["name"], "/" + entry["id"])
 
+    def test_skills_are_discoverable_in_workbuddy(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp)
+            build(ROOT / "skills", output, "KiwordApp/KiwordListen-skills", "skills-test")
+            catalog = json.loads((output / "catalog.json").read_text())
+            for entry in catalog["skills"]:
+                self.assertIn("workbuddy", entry["agents"])
+
     def test_release_assets_and_checksum(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp)
