@@ -1,0 +1,10 @@
+{
+  "id": "kw-cards",
+  "version": "1.0.2",
+  "name": "/kw-cards",
+  "description": "Turn learning materials into sourced offline flashcards with review tracking and Anki export.",
+  "category": "learning",
+  "group": "after",
+  "agents": ["codex", "claude", "claude-code", "workbuddy"],
+  "mcp": []
+}

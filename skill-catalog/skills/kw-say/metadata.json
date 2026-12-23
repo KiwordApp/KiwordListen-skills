@@ -1,0 +1,17 @@
+{
+  "id": "kw-say",
+  "version": "1.0.5",
+  "name": "/kw-say",
+  "description": "Draft a useful spoken contribution to the current Kiword Listen discussion.",
+  "category": "meeting",
+  "group": "during",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "get_live_transcript"
+  ]
+}

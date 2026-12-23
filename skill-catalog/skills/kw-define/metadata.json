@@ -1,0 +1,17 @@
+{
+  "id": "kw-define",
+  "version": "1.0.5",
+  "name": "/kw-define",
+  "description": "Explain an unfamiliar term or statement in the current Kiword Listen meeting.",
+  "category": "meeting",
+  "group": "during",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "get_live_transcript"
+  ]
+}

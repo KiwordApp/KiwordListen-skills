@@ -1,0 +1,18 @@
+{
+  "id": "kw-prep",
+  "version": "1.0.3",
+  "name": "/kw-prep",
+  "description": "Prepare an interviewer with role-relevant questions and evidence to seek.",
+  "category": "interview",
+  "group": "before",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}

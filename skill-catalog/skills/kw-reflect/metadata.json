@@ -1,0 +1,18 @@
+{
+  "id": "kw-reflect",
+  "version": "1.0.3",
+  "name": "/kw-reflect",
+  "description": "Review an interview from the candidate perspective and identify practical improvements.",
+  "category": "interview",
+  "group": "after",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}
