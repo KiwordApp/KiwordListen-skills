@@ -1,0 +1,19 @@
+{
+  "id": "kw-todos",
+  "version": "1.0.4",
+  "name": "/kw-todos",
+  "description": "Collect action items and commitments from recent Kiword Listen meetings.",
+  "category": "meeting",
+  "group": "across",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "list_meetings",
+    "get_meeting_overview",
+    "get_transcript_segment"
+  ]
+}

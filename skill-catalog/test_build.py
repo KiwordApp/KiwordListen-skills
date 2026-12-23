@@ -14,10 +14,10 @@ class CatalogTest(unittest.TestCase):
             output = Path(temp)
             build(ROOT / "skills", output, "KiwordApp/KiwordListen-skills", "skills-test")
             catalog = json.loads((output / "catalog.json").read_text())
-            skill = next(s for s in catalog["skills"] if s["id"] == "kiword-meeting-suggest-questions")
+            skill = next(s for s in catalog["skills"] if s["id"] == "kw-ask")
             self.assertIn("claude-code", skill["agents"])
             for entry in catalog["skills"]:
-                self.assertTrue(entry["id"].startswith("kiword-"))
+                self.assertTrue(entry["id"].startswith("kw-"))
                 self.assertEqual(entry["name"], "/" + entry["id"])
 
     def test_skills_are_discoverable_in_workbuddy(self):
@@ -48,15 +48,15 @@ class CatalogTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "invalid skill directory"):
                 build(source, Path(temp) / "out", "KiwordApp/KiwordListen-skills", "skills-test")
 
-    def test_reject_category_mismatch(self):
+    def test_category_is_independent_of_id(self):
         with tempfile.TemporaryDirectory() as temp:
             source = Path(temp) / "skills"
-            skill = source / "kiword-learning-example"
+            skill = source / "kw-example"
             skill.mkdir(parents=True)
-            metadata = {"id": skill.name, "version": "1.0.0", "name": "Example", "description": "Example", "category": "meeting", "group": "after"}
+            metadata = {"id": skill.name, "version": "1.0.0", "name": "/kw-example", "description": "Example", "category": "meeting", "group": "after", "agents": ["codex"], "mcp": []}
             (skill / "metadata.json").write_text(json.dumps(metadata))
-            with self.assertRaisesRegex(ValueError, "kiword-<category>"):
-                build(source, Path(temp) / "out", "KiwordApp/KiwordListen-skills", "skills-test")
+            (skill / "SKILL.md").write_text("---\nname: kw-example\ndescription: Example\n---\n")
+            build(source, Path(temp) / "out", "KiwordApp/KiwordListen-skills", "skills-test")
 
     def test_reject_invalid_repository(self):
         with tempfile.TemporaryDirectory() as temp:

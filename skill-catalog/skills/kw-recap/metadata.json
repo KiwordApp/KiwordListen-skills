@@ -1,0 +1,10 @@
+{
+  "id": "kw-recap",
+  "version": "1.0.3",
+  "name": "/kw-recap",
+  "description": "Summarize decisions and action items from a meeting.",
+  "category": "meeting",
+  "group": "after",
+  "agents": ["codex", "claude", "claude-code", "workbuddy"],
+  "mcp": ["get_meeting_overview", "get_transcript_segment"]
+}

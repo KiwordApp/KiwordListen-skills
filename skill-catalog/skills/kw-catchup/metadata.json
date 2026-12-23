@@ -1,0 +1,17 @@
+{
+  "id": "kw-catchup",
+  "version": "1.0.5",
+  "name": "/kw-catchup",
+  "description": "Catch someone up on the part of an active Kiword Listen meeting they missed.",
+  "category": "meeting",
+  "group": "during",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "get_live_transcript"
+  ]
+}

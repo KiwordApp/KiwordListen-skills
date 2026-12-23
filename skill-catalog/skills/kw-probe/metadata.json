@@ -1,0 +1,17 @@
+{
+  "id": "kw-probe",
+  "version": "1.0.3",
+  "name": "/kw-probe",
+  "description": "Suggest grounded follow-up questions during an interview.",
+  "category": "interview",
+  "group": "during",
+  "agents": [
+    "codex",
+    "claude",
+    "claude-code",
+    "workbuddy"
+  ],
+  "mcp": [
+    "get_live_transcript"
+  ]
+}
