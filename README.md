@@ -3,6 +3,10 @@
 Official skill catalog for Kiword Listen. Skills use the existing Kiword Listen
 MCP tools to help AI agents work with meeting and lecture recordings.
 
+- [Kiword Listen product page](https://www.kiword.app/listen): features, comparison, and FAQ.
+- [Setup and MCP guide](https://www.kiword.app/support/kiword-listen): connect Claude Desktop, Claude Code, Codex, or WorkBuddy.
+- [Kiword Listen application repository](https://github.com/KiwordApp/KiwordListen): source code and Windows builds.
+
 See [the catalog guide](skill-catalog/README.md) for the folder format,
 validation, versioning, and release process. Skill catalog releases are
 published independently from the Kiword Listen application.
