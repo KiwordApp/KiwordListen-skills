@@ -13,26 +13,39 @@ Every skill needs [Kiword Listen](https://www.kiword.app/listen) (Windows 10/11)
 
 Skills that read meetings start with a read-only preflight check, `node scripts/check-listen.mjs`, before their own steps. It prints one JSON object whose `status` is `ready`, `app_missing`, `db_missing`, `schema_old`, or `unsupported_platform`, and the skill tells the agent what to do for each; the same states come from the MCP `get_app_status` tool when Node.js is not available.
 
-Claude Code plugin marketplace:
+Pick the command for the client you use.
+
+**Claude Code** (plugin marketplace, 20 skills at once):
 
 ```text
 /plugin marketplace add KiwordApp/KiwordListen-skills
 /plugin install kiword-listen@kiword-listen-skills
 ```
 
-`npx skills` CLI:
+The same steps work from a terminal: `claude plugin marketplace add KiwordApp/KiwordListen-skills`, then `claude plugin install kiword-listen@kiword-listen-skills`.
+
+**Codex** (plugin marketplace, 20 skills at once):
 
 ```bash
-npx skills add KiwordApp/KiwordListen-skills
+codex plugin marketplace add KiwordApp/KiwordListen-skills
+codex plugin add kiword-listen@kiword-listen-skills
 ```
 
-GitHub CLI:
+**Any agent through the skills CLI** (replace `codex` with `claude-code`, `cursor`, `gemini-cli`, `codebuddy`, or another agent id from `npx skills add --help`; repeat `-s` to install only some skills, for example `-s kw-recap -s kw-todos`):
+
+```bash
+npx skills add KiwordApp/KiwordListen-skills -a codex
+```
+
+**GitHub CLI:**
 
 ```bash
 gh skill install KiwordApp/KiwordListen-skills --all
 ```
 
-In the app: open Kiword Listen, then **Skill → Browse** to install a skill in one click.
+**Kiword Listen app:** open Kiword Listen, then **Skill → Browse** to install a skill in one click for Claude Code, Codex, or WorkBuddy. WorkBuddy skills are installed from the app and live in `~/.workbuddy/skills`.
+
+Use one install route per client. Plugin skills are namespaced (`/kiword-listen:kw-recap` in Claude Code, `kiword-listen:kw-recap` in Codex) and load next to skills installed into `~/.claude/skills`, `~/.agents/skills`, or `~/.workbuddy/skills`. Installing both the plugin and the per-skill copy of the same workflow makes it appear twice.
 
 See [the catalog guide](skill-catalog/README.md) for the folder format,
 validation, versioning, and release process. Skill catalog releases are

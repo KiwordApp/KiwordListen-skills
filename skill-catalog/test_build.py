@@ -71,6 +71,19 @@ class CatalogTest(unittest.TestCase):
             else:
                 self.assertFalse(script.exists())
 
+    def test_plugin_marketplaces_share_one_plugin_folder(self):
+        repo = ROOT.parent
+        claude = json.loads((repo / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
+        codex = json.loads((repo / ".agents" / "plugins" / "marketplace.json").read_text(encoding="utf-8"))
+        claude_plugin = claude["plugins"][0]
+        codex_plugin = codex["plugins"][0]
+        self.assertEqual(claude_plugin["name"], codex_plugin["name"])
+        self.assertEqual((repo / claude_plugin["source"]).resolve(), ROOT.resolve())
+        self.assertEqual((repo / codex_plugin["source"]["path"]).resolve(), ROOT.resolve())
+        manifest = json.loads((ROOT / ".codex-plugin" / "plugin.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["name"], codex_plugin["name"])
+        self.assertTrue((ROOT / manifest["skills"]).is_dir())
+
     def test_reject_invalid_repository(self):
         with tempfile.TemporaryDirectory() as temp:
             with self.assertRaises(ValueError):
