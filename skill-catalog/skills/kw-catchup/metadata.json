@@ -1,6 +1,6 @@
 {
   "id": "kw-catchup",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "name": "/kw-catchup",
   "description": "Catch someone up on the part of an active Kiword Listen meeting they missed.",
   "category": "meeting",
@@ -12,6 +12,7 @@
     "workbuddy"
   ],
   "mcp": [
+    "get_app_status",
     "get_live_transcript"
   ]
 }

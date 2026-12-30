@@ -1,6 +1,6 @@
 {
   "id": "kw-say",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "name": "/kw-say",
   "description": "Draft a useful spoken contribution to the current Kiword Listen discussion.",
   "category": "meeting",
@@ -12,6 +12,7 @@
     "workbuddy"
   ],
   "mcp": [
+    "get_app_status",
     "get_live_transcript"
   ]
 }

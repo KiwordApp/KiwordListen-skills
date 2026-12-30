@@ -1,6 +1,6 @@
 {
   "id": "kw-feedback",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "name": "/kw-feedback",
   "description": "Draft evidence-based interview feedback for human review.",
   "category": "interview",
@@ -12,6 +12,7 @@
     "workbuddy"
   ],
   "mcp": [
+    "get_app_status",
     "get_meeting_overview",
     "get_transcript_segment"
   ]

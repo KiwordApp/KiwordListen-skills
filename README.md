@@ -7,6 +7,31 @@ MCP tools to help AI agents work with meeting and lecture recordings.
 - [Setup and MCP guide](https://www.kiword.app/support/kiword-listen): connect Claude Desktop, Claude Code, Codex, or WorkBuddy.
 - [Kiword Listen application repository](https://github.com/KiwordApp/KiwordListen): source code and Windows builds.
 
+## Install
+
+Every skill needs [Kiword Listen](https://www.kiword.app/listen) (Windows 10/11) and its local MCP server. When the app or its MCP connection is missing, each skill tells the agent how to install Kiword Listen and connect the server instead of guessing meeting content.
+
+Claude Code plugin marketplace:
+
+```text
+/plugin marketplace add KiwordApp/KiwordListen-skills
+/plugin install kiword-listen@kiword-listen-skills
+```
+
+`npx skills` CLI:
+
+```bash
+npx skills add KiwordApp/KiwordListen-skills
+```
+
+GitHub CLI:
+
+```bash
+gh skill install KiwordApp/KiwordListen-skills --all
+```
+
+In the app: open Kiword Listen, then **Skill → Browse** to install a skill in one click.
+
 See [the catalog guide](skill-catalog/README.md) for the folder format,
 validation, versioning, and release process. Skill catalog releases are
 published independently from the Kiword Listen application.
