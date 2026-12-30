@@ -1,0 +1,14 @@
+{
+  "name": "kiword-listen",
+  "version": "1.0.0",
+  "description": "Official Kiword Listen skills. Each skill reads meetings through the local Kiword Listen MCP server and guides the user to install and connect Kiword Listen when it is missing.",
+  "skills": "./skills/",
+  "author": {
+    "name": "KiwordApp",
+    "url": "https://github.com/KiwordApp"
+  },
+  "homepage": "https://www.kiword.app/listen",
+  "repository": "https://github.com/KiwordApp/KiwordListen-skills",
+  "license": "MIT",
+  "keywords": ["meeting", "transcription", "notes", "mcp", "kiword-listen"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "kiword-listen-skills",
+  "interface": {
+    "displayName": "Kiword Listen Skills"
+  },
+  "plugins": [
+    {
+      "name": "kiword-listen",
+      "source": {
+        "source": "local",
+        "path": "./skill-catalog"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
