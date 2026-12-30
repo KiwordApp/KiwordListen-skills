@@ -1,6 +1,6 @@
 {
   "id": "kw-define",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "name": "/kw-define",
   "description": "Explain an unfamiliar term or statement in the current Kiword Listen meeting.",
   "category": "meeting",

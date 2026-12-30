@@ -1,6 +1,6 @@
 {
   "id": "kw-recap",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "name": "/kw-recap",
   "description": "Summarize decisions and action items from a meeting.",
   "category": "meeting",

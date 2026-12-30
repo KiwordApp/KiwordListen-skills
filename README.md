@@ -11,6 +11,8 @@ MCP tools to help AI agents work with meeting and lecture recordings.
 
 Every skill needs [Kiword Listen](https://www.kiword.app/listen) (Windows 10/11) and its local MCP server. When the app or its MCP connection is missing, each skill tells the agent how to install Kiword Listen and connect the server instead of guessing meeting content.
 
+Skills that read meetings start with a read-only preflight check, `node scripts/check-listen.mjs`, before their own steps. It prints one JSON object whose `status` is `ready`, `app_missing`, `db_missing`, `schema_old`, or `unsupported_platform`, and the skill tells the agent what to do for each; the same states come from the MCP `get_app_status` tool when Node.js is not available.
+
 Claude Code plugin marketplace:
 
 ```text
