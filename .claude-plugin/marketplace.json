@@ -1,0 +1,17 @@
+{
+  "name": "kiword-listen-skills",
+  "owner": {
+    "name": "KiwordApp",
+    "url": "https://github.com/KiwordApp"
+  },
+  "description": "Official skill catalog for Kiword Listen: 20 scenario skills for meetings, learning, and interviews.",
+  "plugins": [
+    {
+      "name": "kiword-listen",
+      "source": "./skill-catalog",
+      "description": "Official Kiword Listen skills. Each skill reads meetings through the local Kiword Listen MCP server and guides the user to install and connect Kiword Listen when it is missing.",
+      "category": "productivity",
+      "tags": ["meeting", "transcription", "notes", "mcp", "kiword-listen"]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "kw-rounds",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "name": "/kw-rounds",
   "description": "Synthesize evidence across explicitly identified interview rounds.",
   "category": "interview",
@@ -12,6 +12,7 @@
     "workbuddy"
   ],
   "mcp": [
+    "get_app_status",
     "get_meeting_overview",
     "get_transcript_segment"
   ]
