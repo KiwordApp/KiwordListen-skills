@@ -1,6 +1,6 @@
 {
   "id": "kw-say",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "name": "/kw-say",
   "description": "Draft a useful spoken contribution to the current Kiword Listen discussion.",
   "category": "meeting",

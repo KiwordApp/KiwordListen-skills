@@ -1,6 +1,6 @@
 {
   "id": "kw-prep",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "name": "/kw-prep",
   "description": "Prepare an interviewer with role-relevant questions and evidence to seek.",
   "category": "interview",

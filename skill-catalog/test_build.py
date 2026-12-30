@@ -58,6 +58,19 @@ class CatalogTest(unittest.TestCase):
             (skill / "SKILL.md").write_text("---\nname: kw-example\ndescription: Example\n---\n")
             build(source, Path(temp) / "out", "KiwordApp/KiwordListen-skills", "skills-test")
 
+    def test_mcp_skills_ship_the_shared_preflight_check(self):
+        shared = (ROOT / "shared" / "check-listen.mjs").read_text(encoding="utf-8")
+        for directory in sorted((ROOT / "skills").iterdir()):
+            metadata = json.loads((directory / "metadata.json").read_text(encoding="utf-8"))
+            script = directory / "scripts" / "check-listen.mjs"
+            if metadata["mcp"]:
+                self.assertTrue(script.is_file(), f"{directory.name} is missing scripts/check-listen.mjs")
+                self.assertEqual(script.read_text(encoding="utf-8"), shared)
+                skill = (directory / "SKILL.md").read_text(encoding="utf-8")
+                self.assertIn("node scripts/check-listen.mjs", skill)
+            else:
+                self.assertFalse(script.exists())
+
     def test_reject_invalid_repository(self):
         with tempfile.TemporaryDirectory() as temp:
             with self.assertRaises(ValueError):

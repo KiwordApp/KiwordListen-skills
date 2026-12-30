@@ -1,6 +1,6 @@
 {
   "id": "kw-todos",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "name": "/kw-todos",
   "description": "Collect action items and commitments from recent Kiword Listen meetings.",
   "category": "meeting",
