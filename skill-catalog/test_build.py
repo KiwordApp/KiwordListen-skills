@@ -84,6 +84,15 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(manifest["name"], codex_plugin["name"])
         self.assertTrue((ROOT / manifest["skills"]).is_dir())
 
+    def test_plugin_folder_meets_directory_requirements(self):
+        manifest = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
+        codex = json.loads((ROOT / ".codex-plugin" / "plugin.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["name"], "kiword-listen")
+        self.assertEqual(manifest["name"], codex["name"])
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertGreaterEqual(len(readme.split()), 40)
+        self.assertTrue((ROOT / "LICENSE").is_file())
+
     def test_reject_invalid_repository(self):
         with tempfile.TemporaryDirectory() as temp:
             with self.assertRaises(ValueError):
