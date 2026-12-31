@@ -1,4 +1,20 @@
-# Kiword Skill catalog
+# Kiword Listen Skills plugin
+
+This folder is the `kiword-listen` plugin for Claude Code and Codex. It ships 20
+scenario skills for meetings, lectures, and interviews: recap, action items,
+decisions, mind maps, flashcards, note writing, quizzes, and interview
+preparation.
+
+Each meeting skill works through the local Kiword Listen MCP server on Windows
+10/11. Before its own steps, every skill that reads meetings runs the read-only
+preflight script `scripts/check-listen.mjs` with Node.js; the script only reads
+local paths (`%LOCALAPPDATA%\Listen` and `%APPDATA%\app.kiword.listen\listen.db`)
+and writes nothing. The plugin bundles no MCP servers, hooks, agents, or LSP
+servers and makes no network requests. Users connect Kiword Listen from
+Settings → MCP in the app, or run `npx -y @kiwordapp/listen-mcp@latest`
+themselves. The plugin is MIT licensed.
+
+## Catalog development
 
 Each directory under `skills/` contains `metadata.json`, `SKILL.md`, and any
 supporting files. The folder and metadata `id` must match the Skill name in
